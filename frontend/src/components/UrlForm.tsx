@@ -24,7 +24,7 @@ const UrlForm = ({ onAnalyze, loading }: Props) => {
     // setUrl(finalUrl) // ensure URL is updated before analysis
     onAnalyze(finalUrl)
 
-    console.log("Submitted URL:", finalUrl) // for debugging
+    // console.log("Submitted URL:", finalUrl) // for debugging
   }
 
   return (
