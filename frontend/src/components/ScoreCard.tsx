@@ -13,7 +13,7 @@ const ScoreCard = ({ label, score = 0, loading = false }: Props) => {
 
   useEffect(() => {
     if (!loading) {
-      setAnimatedScore(0) // reset before animating
+    //   setAnimatedScore(0) // reset before animating
       const timeout = setTimeout(() => setAnimatedScore(score), 100)
       return () => clearTimeout(timeout)
     }
